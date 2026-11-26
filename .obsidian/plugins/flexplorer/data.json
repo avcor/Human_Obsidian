@@ -1,0 +1,46 @@
+{
+  "items": {
+    "/": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Never Eat Alone",
+        "ReadMe.md"
+      ]
+    },
+    "Never Eat Alone": {
+      "isPinned": false,
+      "isHidden": false,
+      "sortOrder": "custom",
+      "customOrder": [
+        "Myth of self Made Man.md",
+        "Ledger Trap.md"
+      ]
+    },
+    "Never Eat Alone/Myth of self Made Man.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795692450188,
+      "mtime": 1795693898055
+    },
+    "Never Eat Alone/Ledger Trap.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795693915987,
+      "mtime": 1795694305440
+    },
+    "ReadMe.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1795690229583,
+      "mtime": 1795690372847
+    }
+  },
+  "showHidden": false,
+  "hidePatterns": [],
+  "newItemPlacement": "top",
+  "copyPlacement": "above",
+  "persistOrderOnCreateDelete": true,
+  "debugMode": false
+}
