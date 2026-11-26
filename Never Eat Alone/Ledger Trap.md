@@ -1,0 +1,2 @@
+- Networking is not a swap help. Help other (not on expense of yourself) and let it go.  
+- Do not make relationships as transactional. 
