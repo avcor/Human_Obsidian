@@ -14,6 +14,7 @@
       "isHidden": false,
       "sortOrder": "custom",
       "customOrder": [
+        "Finding Trading Peers.md",
         "Myth of self Made Man.md",
         "Ledger Trap.md"
       ]
@@ -22,7 +23,7 @@
       "isPinned": false,
       "isHidden": false,
       "ctime": 1795692450188,
-      "mtime": 1795693898055
+      "mtime": 1797938277164
     },
     "Never Eat Alone/Ledger Trap.md": {
       "isPinned": false,
@@ -35,6 +36,12 @@
       "isHidden": false,
       "ctime": 1795690229583,
       "mtime": 1795690372847
+    },
+    "Never Eat Alone/Finding Trading Peers.md": {
+      "isPinned": false,
+      "isHidden": false,
+      "ctime": 1797940493791,
+      "mtime": 1797940493791
     }
   },
   "showHidden": false,
